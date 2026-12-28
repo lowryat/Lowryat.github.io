@@ -1,0 +1,198 @@
+{
+  "generated_at": "2026-12-28T07:12:44+00:00",
+  "data_source": "alpaca-crypto (live)",
+  "symbols": [
+    "BTC",
+    "ETH",
+    "SOL",
+    "AVAX"
+  ],
+  "bars": 250,
+  "period": {
+    "start": "2026-04-23",
+    "end": "2026-12-28"
+  },
+  "allocation_per_variant": 2500.0,
+  "cost_bps": 30.0,
+  "limits": {
+    "daily_dd": 0.03,
+    "weekly_dd": 0.05
+  },
+  "latest_prices": {
+    "BTC": 47987.7255,
+    "ETH": 1534.737,
+    "SOL": 58.4775,
+    "AVAX": 5.537405
+  },
+  "variants": [
+    {
+      "label": "ema_atr_trend",
+      "strategy": "ema_atr_trend",
+      "risk_per_trade_pct": 0.02,
+      "params": {},
+      "symbols": [
+        "AVAX",
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "allocation": 2500.0,
+      "gross_equity": 2383.427806089109,
+      "net_equity": 2346.331119809599,
+      "gross_return_pct": -4.662887756435648,
+      "net_return_pct": -6.146755207616042,
+      "estimated_costs": 37.09668627950998,
+      "sharpe": -0.8518969507113168,
+      "sortino": -0.4765153460015523,
+      "n_trades": 11,
+      "n_wins": 2,
+      "n_losses": 9,
+      "win_rate": 18.181818181818183,
+      "avg_r": -0.20190250963245615,
+      "expectancy_r": -0.2019025096324561,
+      "profit_factor": 0.36035643233377646,
+      "max_consec_loss": 6,
+      "cb_trips": 1,
+      "concentration": {
+        "top_trade_pnl": 60.161120339475815,
+        "top_trade_share": null,
+        "top3_share": null,
+        "pnl_excluding_top": -176.7333142503669,
+        "return_excluding_top_pct": -7.0693325700146765
+      },
+      "max_drawdown": 0.06712723847162705,
+      "worst_daily": 0.025413121939479866,
+      "worst_weekly": 0.05040921835145665
+    },
+    {
+      "label": "donchian_breakout",
+      "strategy": "donchian_breakout",
+      "risk_per_trade_pct": 0.02,
+      "params": {},
+      "symbols": [
+        "AVAX",
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "allocation": 2500.0,
+      "gross_equity": 2675.5003509195744,
+      "net_equity": 2642.5912258935896,
+      "gross_return_pct": 7.020014036782977,
+      "net_return_pct": 5.703649035743584,
+      "estimated_costs": 32.909125025984764,
+      "sharpe": 0.7562621296554389,
+      "sortino": 0.6756365413705677,
+      "n_trades": 11,
+      "n_wins": 5,
+      "n_losses": 6,
+      "win_rate": 45.45454545454545,
+      "avg_r": 0.3515092469805388,
+      "expectancy_r": 0.3515092469805387,
+      "profit_factor": 2.7086522598769673,
+      "max_consec_loss": 3,
+      "cb_trips": 1,
+      "concentration": {
+        "top_trade_pnl": 103.46906998281871,
+        "top_trade_share": 0.5895661714672864,
+        "top3_share": 1.3611309262206772,
+        "pnl_excluding_top": 72.03128093675564,
+        "return_excluding_top_pct": 2.8812512374702255
+      },
+      "max_drawdown": 0.0565529485952232,
+      "worst_daily": 0.0335080524699215,
+      "worst_weekly": 0.04021478445469456
+    },
+    {
+      "label": "momentum_regime",
+      "strategy": "momentum_regime",
+      "risk_per_trade_pct": 0.02,
+      "params": {},
+      "symbols": [
+        "AVAX",
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "allocation": 2500.0,
+      "gross_equity": 2814.050629900221,
+      "net_equity": 2763.9703084365033,
+      "gross_return_pct": 12.562025196008836,
+      "net_return_pct": 10.55881233746013,
+      "estimated_costs": 50.08032146371775,
+      "sharpe": 1.533975560218898,
+      "sortino": 1.4151805591590754,
+      "n_trades": 16,
+      "n_wins": 8,
+      "n_losses": 8,
+      "win_rate": 50.0,
+      "avg_r": 0.4331578761854337,
+      "expectancy_r": 0.4331578761854337,
+      "profit_factor": 4.306686399171569,
+      "max_consec_loss": 4,
+      "cb_trips": 1,
+      "concentration": {
+        "top_trade_pnl": 230.74453934337163,
+        "top_trade_share": 0.7347367506210167,
+        "top3_share": 1.0697770142334482,
+        "pnl_excluding_top": 83.30609055684903,
+        "return_excluding_top_pct": 3.332243622273961
+      },
+      "max_drawdown": 0.033189977342898365,
+      "worst_daily": 0.03068322787829736,
+      "worst_weekly": 0.03068322787829738
+    },
+    {
+      "label": "dual_momentum_adaptive",
+      "strategy": "dual_momentum_adaptive",
+      "risk_per_trade_pct": 0.02,
+      "params": {},
+      "symbols": [
+        "AVAX",
+        "BTC",
+        "ETH",
+        "SOL"
+      ],
+      "allocation": 2500.0,
+      "gross_equity": 2735.2459380618848,
+      "net_equity": 2658.2851420606526,
+      "gross_return_pct": 9.40983752247539,
+      "net_return_pct": 6.3314056824261025,
+      "estimated_costs": 76.96079600123218,
+      "sharpe": 0.9400635445881286,
+      "sortino": 0.7751593959510327,
+      "n_trades": 23,
+      "n_wins": 9,
+      "n_losses": 14,
+      "win_rate": 39.130434782608695,
+      "avg_r": 0.3014290071716293,
+      "expectancy_r": 0.3014290071716293,
+      "profit_factor": 1.868694878113241,
+      "max_consec_loss": 7,
+      "cb_trips": 2,
+      "concentration": {
+        "top_trade_pnl": 151.83772090154156,
+        "top_trade_share": 0.6454424767223721,
+        "top3_share": 1.536356213824313,
+        "pnl_excluding_top": 83.4082171603446,
+        "return_excluding_top_pct": 3.3363286864137844
+      },
+      "max_drawdown": 0.07207731751689776,
+      "worst_daily": 0.0342833735663145,
+      "worst_weekly": 0.04502987466480271
+    }
+  ],
+  "ensemble": {
+    "label": "ENSEMBLE",
+    "allocation": 10000.0,
+    "gross_equity": 10608.224724970789,
+    "net_equity": 10411.177796200343,
+    "gross_return_pct": 6.082247249707889,
+    "net_return_pct": 4.111777962003434,
+    "estimated_costs": 197.04692877044468,
+    "n_trades": 61,
+    "max_drawdown": 0.04086824734454661,
+    "worst_daily": 0.022055475118339496,
+    "worst_weekly": 0.024241766333240114
+  }
+}
